@@ -1,0 +1,11 @@
+[project]
+name = "youtube-insights-mcp"
+version = "0.1.0"
+description = "MCP server for extracting insights from YouTube videos"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "youtube-transcript-api>=0.6.0",
+    "requests>=2.31.0",
+]
